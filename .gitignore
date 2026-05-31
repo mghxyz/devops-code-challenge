@@ -1,0 +1,31 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+
+# Local variable and backend files - may hold secrets / account-specific values
+*.tfvars
+!*.tfvars.example
+backend.hcl
+!backend.hcl.example
+*.auto.tfvars
+
+# Lock files are fine to commit, but ignore CLI config and plan output
+.terraformrc
+terraform.rc
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Lambda build artifacts
+*.zip
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
+*.swp

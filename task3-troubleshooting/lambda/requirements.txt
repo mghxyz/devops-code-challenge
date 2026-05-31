@@ -1,0 +1,5 @@
+# boto3 is provided by the AWS Lambda Python runtime, so it is NOT bundled into
+# the deployment package (the archive only contains handler.py). This file is
+# kept for local development / testing only. Pinned to a current release rather
+# than the long-EOL 1.18.67 that was here before.
+boto3==1.35.99

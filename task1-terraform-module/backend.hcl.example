@@ -1,0 +1,5 @@
+# Copy to backend.hcl and fill in the values printed by the bootstrap step.
+# Used with: terraform init -backend-config=backend.hcl
+bucket         = "devops-challenge-tfstate-123456789012"
+dynamodb_table = "terraform-state-lock"
+region         = "us-east-1"
